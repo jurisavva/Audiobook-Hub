@@ -2,6 +2,8 @@
 
 **Аудиокниги для Android · Audiobooks for Android**
 
+**[Скачать APK / Download APK · 0.7.4 Alpha](https://github.com/jurisavva/Audiobook-Hub/releases/download/v0.7.4-alpha/Audiobook-Hub-0.7.4-alpha.apk)** · [SHA-256](https://github.com/jurisavva/Audiobook-Hub/releases/tag/v0.7.4-alpha)
+
 [English](#english) · [Релизы / Releases](https://github.com/jurisavva/Audiobook-Hub/releases) · [Отзывы / Feedback](https://github.com/jurisavva/Audiobook-Hub/issues/new)
 
 ## Русский
@@ -18,11 +20,11 @@
 
 ### Как начать
 
-1. Откройте [страницу выпусков](https://github.com/jurisavva/Audiobook-Hub/releases). Когда альфа-версия будет опубликована, APK появится в разделе **Assets**. Архивы **Source code** не содержат приложение.
+1. Скачайте APK по ссылке выше. Публичная альфа устанавливается отдельно от тестовой версии 0.7.4. Библиотека автоматически не переносится.
 2. На телефоне с Android 8.0 или новее откройте APK. Перед обновлением сохраните резервную копию библиотеки в настройках.
 3. В библиотеке выберите «Добавить аудиокнигу» → «Локальная папка» и разрешите доступ к папке с книгами, например `Audiobooks`.
 
-Это альфа-версия. Используйте записи, на прослушивание и скачивание которых у вас есть права. Онлайн-поиск отправляет запрос подключённым источникам.
+Трекеры добавляются вручную через «Источники → Торрент-трекеры → Добавить трекер». Используйте записи, на прослушивание и скачивание которых у вас есть права. Онлайн-поиск отправляет запрос подключённым источникам.
 
 **Нашли ошибку?** [Создайте обращение](https://github.com/jurisavva/Audiobook-Hub/issues/new). Укажите модель телефона, версии Android и приложения, шаги для повторения и ожидаемый результат. Обращения публичны. Удалите из скриншотов личные данные, пароли и ссылки с ключами доступа.
 
@@ -38,10 +40,10 @@ Listen to local audiobooks and online recordings. Audiobook Hub remembers your c
 
 ### Getting started
 
-1. Visit [Releases](https://github.com/jurisavva/Audiobook-Hub/releases). Once the alpha is published, download the APK under **Assets**. The **Source code** archives do not contain the app.
+1. Download the APK above. The public alpha installs separately from the private test build. Your library is not copied automatically.
 2. Open the APK on Android 8.0 or later. Back up your library in Settings before updating.
 3. In Library, choose **Add audiobook → Local folder** and grant access to your audiobook folder.
 
-This is alpha software. Only use recordings you have permission to stream or download. Online searches send your query to connected providers.
+Add HTTPS trackers manually under **Sources → Torrent trackers**. Only use recordings you have permission to stream or download. Online searches send your query to connected providers.
 
 [Report a problem or suggest a feature](https://github.com/jurisavva/Audiobook-Hub/issues/new). Include your device, Android and app versions, steps to reproduce and expected behavior. Issues are public. Remove personal data and credentials before posting.
